@@ -1,0 +1,7 @@
+beautifulsoup4
+requests
+xlrd
+matplotlib
+prophet
+python-dotenv
+psycopg2-binary
